@@ -1,0 +1,17 @@
+[tool.poetry]
+name = "heart-and-training"
+version = "0.1.0"
+description = "Library of calculators for heart rate zones and general tools for training"
+authors = ["Ben West <ben.west.500@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.14"
+
+[tool.poetry.group.dev.dependencies]
+mkdocs-material = "^9.7.6"
+pytest = "^9.1.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
